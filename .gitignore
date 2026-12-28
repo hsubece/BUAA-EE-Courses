@@ -1,0 +1,39 @@
+# OS & Office temp files
+~$*
+~WRL*
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*.lnk
+*(Security copy)
+
+# IDE & Build caches
+.vs/
+.idea/
+.vscode/
+__pycache__/
+Debug/
+Release/
+x64/
+db/
+incremental_db/
+output_files/
+*.pch
+*.ipch
+*.wlf
+*.aedtresults/
+*.hfssresults/
+
+# Large binaries, raw data & copyrighted textbooks
+*.exe
+*.dll
+*.pak
+*.resS
+*.unity3d
+*.dat
+*.pth
+*.pt
+cifar-10-python.tar.gz
+2-教材/
