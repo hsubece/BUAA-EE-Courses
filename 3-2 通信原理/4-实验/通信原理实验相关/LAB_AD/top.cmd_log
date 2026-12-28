@@ -1,0 +1,8 @@
+xst -intstyle ise -ifn "E:/work/ISE/ZC702/LAB_ZC702/LAB_AD/LAB_AD/top.xst" -ofn "E:/work/ISE/ZC702/LAB_ZC702/LAB_AD/LAB_AD/top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc top_ucf.ucf -p xc7z020-clg400-1 top_cs.ngc top.ngd  
+map -intstyle ise -p xc7z020-clg400-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -mt off -ir off -pr off -lc off -power off -o top_map.ncd top.ngd top.pcf 
+par -w -intstyle ise -ol high -mt off top_map.ncd top.ncd top.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml top.twx top.ncd -o top.twr top.pcf -ucf top_ucf.ucf 
+bitgen -intstyle ise -f top.ut top.ncd 
+vhdtdtfi -lib work AD4246_module.vhd -lib work LED_module.vhd -lib work ADS4246.vhd -lib work top.vhd -prj LAB_AD -o top.spl -module top -template E:/program/ISE147/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family zynq top.spl E:/work/ISE/ZC702/LAB_ZC702/LAB_AD/LAB_AD/top.sym 

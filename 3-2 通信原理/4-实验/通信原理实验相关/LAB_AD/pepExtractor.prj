@@ -1,0 +1,4 @@
+work	"AD4246_module.vhd"
+work	"ADS4246.vhd"
+work	"LED_module.vhd"
+work	"top.vhd"

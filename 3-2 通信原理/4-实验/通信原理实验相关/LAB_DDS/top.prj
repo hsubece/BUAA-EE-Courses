@@ -1,0 +1,6 @@
+vhdl work "ipcore_dir/DCM_top.vhd"
+vhdl work "ipcore_dir/ROM_sin.vhd"
+vhdl work "signal_generate.vhd"
+vhdl work "LED_module.vhd"
+vhdl work "DAC5672.vhd"
+vhdl work "top.vhd"

@@ -1,0 +1,6 @@
+[Inputs]
+CLK
+RESET
+[Outputs]
+=LEDs[3:0]=
+[BiDir]

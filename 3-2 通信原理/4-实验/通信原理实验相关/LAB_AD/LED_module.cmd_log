@@ -1,0 +1,3 @@
+vhdtdtfi -prj LAB_AD -o E:/work/ISE/ZC702/LAB_ZC702/LAB_AD/LAB_AD/LED_module.vhi -module LED_module -template E:/program/ISE147/14.7/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work LED_module.vhd 
+vhdtdtfi -lib work LED_module.vhd -prj LAB_AD -o LED_module.spl -module LED_module -template E:/program/ISE147/14.7/ISE_DS/ISE//data/splfile.tft -deleteonerror 
+spl2sym -intstyle ise -family zynq LED_module.spl E:/work/ISE/ZC702/LAB_ZC702/LAB_AD/LAB_AD/LED_module.sym 

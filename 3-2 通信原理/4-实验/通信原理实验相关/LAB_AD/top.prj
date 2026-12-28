@@ -1,0 +1,6 @@
+vhdl work "ipcore_dir/DCM_top.vhd"
+vhdl work "ipcore_dir/DCM_AD.vhd"
+vhdl work "AD4246_module.vhd"
+vhdl work "LED_module.vhd"
+vhdl work "ADS4246.vhd"
+vhdl work "top.vhd"

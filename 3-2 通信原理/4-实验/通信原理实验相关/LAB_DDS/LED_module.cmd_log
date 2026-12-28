@@ -1,0 +1,1 @@
+vhdtdtfi -prj LAB_DDS -o E:/work/ISE/ZC702/LAB_ZC702/LAB_DDS/LAB_DDS/LED_module.vhi -module LED_module -template E:/program/ISE147/14.7/ISE_DS/ISE//data/vhdlinst.tft -deleteonerror -lib work LED_module.vhd 

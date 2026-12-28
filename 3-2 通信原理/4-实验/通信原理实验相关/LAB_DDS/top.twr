@@ -1,0 +1,108 @@
+--------------------------------------------------------------------------------
+Release 14.7 Trace  (nt)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+E:\program\ISE147\14.7\ISE_DS\ISE\bin\nt\unwrapped\trce.exe -intstyle ise -v 3
+-s 1 -n 3 -fastpaths -xml top.twx top.ncd -o top.twr top.pcf -ucf top.ucf
+
+Design file:              top.ncd
+Physical constraint file: top.pcf
+Device,package,speed:     xc7z020,clg400,C,-1 (PRODUCTION 1.08 2013-10-13)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:3412 - To improve timing, see the Timing Closure User Guide (UG612).
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock GCLK
+------------+------------+------------+------------+------------+------------------+--------+
+            |Max Setup to|  Process   |Max Hold to |  Process   |                  | Clock  |
+Source      | clk (edge) |   Corner   | clk (edge) |   Corner   |Internal Clock(s) | Phase  |
+------------+------------+------------+------------+------------+------------------+--------+
+FPGA_RESET  |   11.377(R)|      SLOW  |   -3.710(R)|      FAST  |CLK               |   0.000|
+------------+------------+------------+------------+------------+------------------+--------+
+
+Clock GCLK to Pad
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+            |Max (slowest) clk|  Process   |Min (fastest) clk|  Process   |                  | Clock  |
+Destination |  (edge) to PAD  |   Corner   |  (edge) to PAD  |   Corner   |Internal Clock(s) | Phase  |
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+DA_DBP1<0>  |         5.404(R)|      SLOW  |         1.495(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<1>  |         5.604(R)|      SLOW  |         1.535(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<2>  |         5.699(R)|      SLOW  |         1.579(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<3>  |         5.662(R)|      SLOW  |         1.563(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<4>  |         5.575(R)|      SLOW  |         1.549(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<5>  |         5.382(R)|      SLOW  |         1.472(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<6>  |         5.828(R)|      SLOW  |         1.633(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<7>  |         5.576(R)|      SLOW  |         1.544(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<8>  |         5.771(R)|      SLOW  |         1.636(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<9>  |         5.765(R)|      SLOW  |         1.633(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<10> |         5.369(R)|      SLOW  |         1.462(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<11> |         6.290(R)|      SLOW  |         1.863(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<12> |         5.536(R)|      SLOW  |         1.500(R)|      FAST  |CLK               |   0.000|
+DA_DBP1<13> |         5.604(R)|      SLOW  |         1.505(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<0>  |         6.040(R)|      SLOW  |         1.719(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<1>  |         5.914(R)|      SLOW  |         1.685(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<2>  |         6.024(R)|      SLOW  |         1.738(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<3>  |         5.929(R)|      SLOW  |         1.703(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<4>  |         6.051(R)|      SLOW  |         1.794(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<5>  |         6.058(R)|      SLOW  |         1.741(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<6>  |         5.519(R)|      SLOW  |         1.496(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<7>  |         5.686(R)|      SLOW  |         1.576(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<8>  |         5.488(R)|      SLOW  |         1.494(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<9>  |         5.769(R)|      SLOW  |         1.618(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<10> |         5.727(R)|      SLOW  |         1.619(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<11> |         5.546(R)|      SLOW  |         1.546(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<12> |         5.238(R)|      SLOW  |         1.361(R)|      FAST  |CLK               |   0.000|
+DA_DBP2<13> |         5.191(R)|      SLOW  |         1.338(R)|      FAST  |CLK               |   0.000|
+FPGA_LEDs<0>|         5.635(R)|      SLOW  |         1.546(R)|      FAST  |CLK               |   0.000|
+FPGA_LEDs<1>|         6.437(R)|      SLOW  |         1.794(R)|      FAST  |CLK               |   0.000|
+FPGA_LEDs<2>|         5.967(R)|      SLOW  |         1.819(R)|      FAST  |CLK               |   0.000|
+FPGA_LEDs<3>|         4.772(R)|      SLOW  |         1.461(R)|      FAST  |CLK               |   0.000|
+------------+-----------------+------------+-----------------+------------+------------------+--------+
+
+Clock to Setup on destination clock GCLK
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+GCLK           |    3.415|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Pad to Pad
+---------------+---------------+---------+
+Source Pad     |Destination Pad|  Delay  |
+---------------+---------------+---------+
+GCLK           |DA_CLK1        |    5.437|
+GCLK           |DA_CLK2        |    5.298|
+---------------+---------------+---------+
+
+
+Analysis completed Tue Mar 07 22:10:20 2017 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 384 MB
+
+
+

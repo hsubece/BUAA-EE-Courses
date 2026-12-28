@@ -1,0 +1,2 @@
+vhdl work ../../DCM_top.vhd
+vhdl work ../example_design/DCM_top_exdes.vhd

@@ -1,0 +1,2 @@
+vhdl work "ipcore_dir/ROM_sin.vhd"
+vhdl work "signal_generate.vhd"

@@ -1,0 +1,478 @@
+Release 14.7 - xst P.20131013 (nt)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.07 secs
+ 
+--> Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.07 secs
+ 
+--> Reading design: top.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "top.prj"
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "top"
+Output Format                      : NGC
+Target Device                      : xc7z020-1-clg400
+
+---- Source Options
+Top Module Name                    : top
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Shift Register Extraction          : YES
+ROM Style                          : Auto
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Shift Register Minimum Size        : 2
+Use DSP Block                      : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+LUT Combining                      : Auto
+Reduce Control Sets                : Auto
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 32
+Register Duplication               : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Auto
+Use Synchronous Set                : Auto
+Use Synchronous Reset              : Auto
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Power Reduction                    : NO
+Keep Hierarchy                     : No
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+DSP48 Utilization Ratio            : 100
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+---- Other Options
+Cores Search Directories           : {"ipcore_dir"  }
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Parsing VHDL file "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\ipcore_dir\DCM_top.vhd" into library work
+Parsing entity <DCM_top>.
+Parsing architecture <xilinx> of entity <dcm_top>.
+Parsing VHDL file "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\ipcore_dir\ROM_sin.vhd" into library work
+Parsing entity <ROM_sin>.
+Parsing architecture <ROM_sin_a> of entity <rom_sin>.
+Parsing VHDL file "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\signal_generate.vhd" into library work
+Parsing entity <signal_generate>.
+Parsing architecture <Behavioral> of entity <signal_generate>.
+Parsing VHDL file "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\LED_module.vhd" into library work
+Parsing entity <LED_module>.
+Parsing architecture <Behavioral> of entity <led_module>.
+Parsing VHDL file "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\DAC5672.vhd" into library work
+Parsing entity <DAC5672>.
+Parsing architecture <Behavioral> of entity <dac5672>.
+Parsing VHDL file "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\top.vhd" into library work
+Parsing entity <top>.
+Parsing architecture <Behavioral> of entity <top>.
+
+=========================================================================
+*                            HDL Elaboration                            *
+=========================================================================
+
+Elaborating entity <top> (architecture <Behavioral>) from library <work>.
+
+Elaborating entity <DCM_top> (architecture <xilinx>) from library <work>.
+
+Elaborating entity <signal_generate> (architecture <Behavioral>) from library <work>.
+
+Elaborating entity <ROM_sin> (architecture <ROM_sin_a>) from library <work>.
+
+Elaborating entity <DAC5672> (architecture <Behavioral>) from library <work>.
+
+Elaborating entity <LED_module> (architecture <Behavioral>) from library <work>.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <top>.
+    Related source file is "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\top.vhd".
+INFO:Xst:3210 - "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\top.vhd" line 109: Output port <LOCKED> of the instance <Inst_DCM_top> is unconnected or connected to loadless signal.
+    Summary:
+	no macro.
+Unit <top> synthesized.
+
+Synthesizing Unit <DCM_top>.
+    Related source file is "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\ipcore_dir\DCM_top.vhd".
+    Summary:
+	no macro.
+Unit <DCM_top> synthesized.
+
+Synthesizing Unit <signal_generate>.
+    Related source file is "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\signal_generate.vhd".
+    Found 5-bit register for signal <ROM_ADDR>.
+    Found 5-bit adder for signal <ROM_ADDR[4]_GND_41_o_add_1_OUT> created at line 71.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred   5 D-type flip-flop(s).
+	inferred   1 Multiplexer(s).
+Unit <signal_generate> synthesized.
+
+Synthesizing Unit <DAC5672>.
+    Related source file is "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\DAC5672.vhd".
+    Register <DA_DBP1> equivalent to <DA_DBP2> has been removed
+    Found 14-bit register for signal <DA_DBP2>.
+    Summary:
+	inferred  14 D-type flip-flop(s).
+Unit <DAC5672> synthesized.
+
+Synthesizing Unit <LED_module>.
+    Related source file is "E:\work\ISE\ZC702\LAB_ZC702\LAB_DDS\LAB_DDS\LED_module.vhd".
+    Found 24-bit register for signal <cnt>.
+    Found 4-bit register for signal <LED_Reg>.
+    Found 24-bit adder for signal <cnt[23]_GND_44_o_add_1_OUT> created at line 57.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred  28 D-type flip-flop(s).
+	inferred   1 Multiplexer(s).
+Unit <LED_module> synthesized.
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Adders/Subtractors                                   : 2
+ 24-bit adder                                          : 1
+ 5-bit adder                                           : 1
+# Registers                                            : 4
+ 14-bit register                                       : 1
+ 24-bit register                                       : 1
+ 4-bit register                                        : 1
+ 5-bit register                                        : 1
+# Multiplexers                                         : 2
+ 24-bit 2-to-1 multiplexer                             : 1
+ 5-bit 2-to-1 multiplexer                              : 1
+
+=========================================================================
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Reading core <ipcore_dir/ROM_sin.ngc>.
+Loading core <ROM_sin> for timing and area information for instance <Inst_ROM_sin>.
+
+Synthesizing (advanced) Unit <LED_module>.
+The following registers are absorbed into counter <cnt>: 1 register on signal <cnt>.
+Unit <LED_module> synthesized (advanced).
+
+Synthesizing (advanced) Unit <signal_generate>.
+The following registers are absorbed into counter <ROM_ADDR>: 1 register on signal <ROM_ADDR>.
+Unit <signal_generate> synthesized (advanced).
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# Counters                                             : 2
+ 24-bit up counter                                     : 1
+ 5-bit up counter                                      : 1
+# Registers                                            : 18
+ Flip-Flops                                            : 18
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+
+Optimizing unit <top> ...
+
+Optimizing unit <DAC5672> ...
+INFO:Xst:2261 - The FF/Latch <Inst_LED_module/cnt_0> in Unit <top> is equivalent to the following FF/Latch, which will be removed : <Inst_signal_generate/ROM_ADDR_0> 
+INFO:Xst:2261 - The FF/Latch <Inst_LED_module/cnt_1> in Unit <top> is equivalent to the following FF/Latch, which will be removed : <Inst_signal_generate/ROM_ADDR_1> 
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block top, actual ratio is 0.
+
+Final Macro Processing ...
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 45
+ Flip-Flops                                            : 45
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Design Summary                             *
+=========================================================================
+
+Top Level Output File Name         : top.ngc
+
+Primitive and Black Box Usage:
+------------------------------
+# BELS                             : 109
+#      GND                         : 2
+#      INV                         : 3
+#      LUT1                        : 23
+#      LUT4                        : 2
+#      LUT5                        : 26
+#      LUT6                        : 4
+#      MUXCY                       : 23
+#      VCC                         : 2
+#      XORCY                       : 24
+# FlipFlops/Latches                : 45
+#      FDC                         : 41
+#      FDCE                        : 3
+#      FDPE                        : 1
+# RAMS                             : 1
+#      RAMB18E1                    : 1
+# Clock Buffers                    : 2
+#      BUFG                        : 2
+# IO Buffers                       : 39
+#      IBUF                        : 1
+#      IBUFG                       : 1
+#      OBUF                        : 37
+# Others                           : 1
+#      MMCME2_ADV                  : 1
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 7z020clg400-1 
+
+
+Slice Logic Utilization: 
+ Number of Slice Registers:              45  out of  106400     0%  
+ Number of Slice LUTs:                   58  out of  53200     0%  
+    Number used as Logic:                58  out of  53200     0%  
+
+Slice Logic Distribution: 
+ Number of LUT Flip Flop pairs used:     75
+   Number with an unused Flip Flop:      30  out of     75    40%  
+   Number with an unused LUT:            17  out of     75    22%  
+   Number of fully used LUT-FF pairs:    28  out of     75    37%  
+   Number of unique control sets:         2
+
+IO Utilization: 
+ Number of IOs:                          39
+ Number of bonded IOBs:                  39  out of    125    31%  
+
+Specific Feature Utilization:
+ Number of Block RAM/FIFO:                1  out of    140     0%  
+    Number using Block RAM only:          1
+ Number of BUFG/BUFGCTRLs:                2  out of     32     6%  
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+Timing Report
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+Inst_DCM_top/clkout0               | BUFG                   | 46    |
+-----------------------------------+------------------------+-------+
+
+Asynchronous Control Signals Information:
+----------------------------------------
+No asynchronous control signals found in this design
+
+Timing Summary:
+---------------
+Speed Grade: -1
+
+   Minimum period: 2.864ns (Maximum Frequency: 349.162MHz)
+   Minimum input arrival time before clock: 1.345ns
+   Maximum output required time after clock: 0.687ns
+   Maximum combinational path delay: 0.000ns
+
+Timing Details:
+---------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'Inst_DCM_top/clkout0'
+  Clock period: 2.864ns (frequency: 349.162MHz)
+  Total number of paths / destination ports: 1014 / 59
+-------------------------------------------------------------------------
+Delay:               2.864ns (Levels of Logic = 1)
+  Source:            Inst_signal_generate/Inst_ROM_sin/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_init.ram/NO_BMM_INFO.SP.WIDE_PRIM18.ram (RAM)
+  Destination:       Inst_DAC5672/DA_DBP2_13 (FF)
+  Source Clock:      Inst_DCM_top/clkout0 rising
+  Destination Clock: Inst_DCM_top/clkout0 rising
+
+  Data Path: Inst_signal_generate/Inst_ROM_sin/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_init.ram/NO_BMM_INFO.SP.WIDE_PRIM18.ram to Inst_DAC5672/DA_DBP2_13
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     RAMB18E1:CLKARDCLK->DOBDO10    1   2.454   0.399  U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_init.ram/NO_BMM_INFO.SP.WIDE_PRIM18.ram (douta<13>)
+     end scope: 'Inst_signal_generate/Inst_ROM_sin:douta<13>'
+     FDC:D                     0.011          Inst_DAC5672/DA_DBP2_13
+    ----------------------------------------
+    Total                      2.864ns (2.465ns logic, 0.399ns route)
+                                       (86.1% logic, 13.9% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'Inst_DCM_top/clkout0'
+  Total number of paths / destination ports: 45 / 45
+-------------------------------------------------------------------------
+Offset:              1.345ns (Levels of Logic = 2)
+  Source:            FPGA_RESET (PAD)
+  Destination:       Inst_LED_module/LED_Reg_3 (FF)
+  Destination Clock: Inst_DCM_top/clkout0 rising
+
+  Data Path: FPGA_RESET to Inst_LED_module/LED_Reg_3
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             1   0.000   0.399  FPGA_RESET_IBUF (FPGA_RESET_IBUF)
+     INV:I->O             45   0.067   0.554  FPGA_RESET_inv1_INV_0 (FPGA_RESET_inv)
+     FDC:CLR                   0.325          Inst_signal_generate/ROM_ADDR_2
+    ----------------------------------------
+    Total                      1.345ns (0.392ns logic, 0.953ns route)
+                                       (29.1% logic, 70.9% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'Inst_DCM_top/clkout0'
+  Total number of paths / destination ports: 32 / 32
+-------------------------------------------------------------------------
+Offset:              0.687ns (Levels of Logic = 1)
+  Source:            Inst_LED_module/LED_Reg_3 (FF)
+  Destination:       FPGA_LEDs<3> (PAD)
+  Source Clock:      Inst_DCM_top/clkout0 rising
+
+  Data Path: Inst_LED_module/LED_Reg_3 to FPGA_LEDs<3>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDCE:C->Q             2   0.282   0.405  Inst_LED_module/LED_Reg_3 (Inst_LED_module/LED_Reg_3)
+     OBUF:I->O                 0.000          FPGA_LEDs_3_OBUF (FPGA_LEDs<3>)
+    ----------------------------------------
+    Total                      0.687ns (0.282ns logic, 0.405ns route)
+                                       (41.0% logic, 59.0% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Delay:               0.000ns (Levels of Logic = 1)
+  Source:            GCLK (PAD)
+  Destination:       Inst_DCM_top/mmcm_adv_inst:CLKIN1 (PAD)
+
+  Data Path: GCLK to Inst_DCM_top/mmcm_adv_inst:CLKIN1
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUFG:I->O            0   0.000   0.000  Inst_DCM_top/clkin1_buf (Inst_DCM_top/clkin1)
+    MMCME2_ADV:CLKIN1          0.000          Inst_DCM_top/mmcm_adv_inst
+    ----------------------------------------
+    Total                      0.000ns (0.000ns logic, 0.000ns route)
+
+=========================================================================
+
+Cross Clock Domains Report:
+--------------------------
+
+Clock to Setup on destination clock Inst_DCM_top/clkout0
+--------------------+---------+---------+---------+---------+
+                    | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock        |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+--------------------+---------+---------+---------+---------+
+Inst_DCM_top/clkout0|    2.864|         |         |         |
+--------------------+---------+---------+---------+---------+
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 6.00 secs
+Total CPU time to Xst completion: 5.88 secs
+ 
+--> 
+
+Total memory usage is 333080 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :    0 (   0 filtered)
+Number of infos    :    3 (   0 filtered)
+

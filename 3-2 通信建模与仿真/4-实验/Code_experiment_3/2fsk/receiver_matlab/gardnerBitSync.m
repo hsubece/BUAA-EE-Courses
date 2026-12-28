@@ -1,0 +1,74 @@
+function [out_bits, out_signal, pos]=gardnerBitSync(signals,Tsym)
+
+
+received=real(signals);
+%% Detection and Correction
+delta=Tsym/2;                  %The shifting value before and after the midway sample
+center(1)=floor(Tsym);
+avgsamples=1;                  %Six values of Gardner algorithm are used to find the average
+rit=0;                         %Iteration counter
+Tau=zeros(1,avgsamples);        %A memory of zeros
+tauvector=zeros(1,1900);       %A memory of zeros for tau vector(2000-100=1900)
+uor=0;                         %A counter for the tau vector
+for ii= (Tsym/2)+1:Tsym:length(received)
+    rit=rit+1;                                      %A counter
+    aa(rit) = Tsym;
+    midsample=received(center(rit));                %The midway sample
+    latesample=received(center(rit)+round(delta));  %The late sample
+    earlysample=received(center(rit)-round(delta)); %The early sample
+    out_signal(rit)=earlysample;                    %Save samples
+    pos(rit)=center(rit)-round(delta);
+    if rit ==1
+        dd(rit)=pos;
+    else
+        dd(rit)=pos(rit)-pos(rit-1);
+    end
+
+    %% Error detection (Gardner Algorithm)
+    if sign(latesample * earlysample) <0
+        sub=latesample-earlysample;
+        Tau(mod(rit,avgsamples)+1)=sub*midsample; % compute tau value
+        if mean(Tau) > 0
+            offset = -1;                %Shift by decreasing
+        else
+            offset = 1;                 %Shift by increasing
+        end
+    else
+        offset = 0;
+    end
+    %% Safe remind values
+    remind(rit)=rem((center(rit)-Tsym/2),Tsym); %Save remind values to find convergence plots
+
+    %% tau vector
+    if rit>=100 && rit<2000                           %tau vector from 100 to 2000 where the convergence%happens
+        uor=uor+1;
+        tauvector(uor)= (remind(rit)-(Tsym/2)).^2;    %Difference between the%estimated tau & the%optimal tau
+    end
+
+    %% Correction
+    center(rit+1)=round(center(rit)+Tsym+offset);% Adding the tau value
+    if center(rit+1) + (Tsym/2)>=length(received)+1 && (center(rit+1) - (Tsym/2)) <= length(received)
+        a(rit+1)= received(round(center(rit+1) - (Tsym/2)));
+        aa(rit+1) = Tsym;
+        break;
+    end
+    if center(rit+1)>=length(received)+1
+        break;                                        %Break the loop when%the midway sample reaches%to 51 samples before%the last sample
+    end
+end
+
+
+%% 画图
+LenPlot=50000;
+figure;
+plot(received(1:Tsym*LenPlot),'-black','LineWidth',1.2); hold on;
+plot(pos(1:LenPlot),out_signal(1:LenPlot),'ro','LineWidth', 1.2); hold on;
+title('Gardner位同步点标注',...
+    'FontName','宋体','FontSize',10,'FontWeight','bold');
+legend({'原始信号波形','Gardner位同步点'},...
+    'Location','northwest','NumColumns',1,...
+    'FontName','宋体','FontSize',10,'FontWeight','bold');
+
+%% out_bits
+out_bits = double(out_signal < 0);
+end
