@@ -1,0 +1,2 @@
+https://github.com/f4exb/sdrangel/releases
+安装程序：sdrangel-7.15.1-win64.exe

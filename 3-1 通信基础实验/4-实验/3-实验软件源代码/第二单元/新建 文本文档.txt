@@ -1,0 +1,3 @@
+选做实验的代码在老师示例代码里
+实时计算系数的用函数ResamplePadding()；
+提前生成系数的用这两个函数GetResampleWeights()和ResamplePaddingWithWeights()
