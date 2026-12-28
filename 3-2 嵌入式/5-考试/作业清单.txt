@@ -1,0 +1,28 @@
+指导
+1.综述嵌入式系统的调试方法
+2.ARM体系结构综述
+3.Makefile 自写一段或注释一段（课后实验题）
+4.Source_project_part_a阅读（课后实验题）
+5.以uC/OSII操作系统为例综述进程间同步和通信的机制
+6.基于QEMU移植ARM-Linux操作系统
+7.Shell与Linux命令之间的关系
+
+1.请注释下列程序，并指出其功能
+    ;……假设R0、R1两个寄存器中分别存两个数a、b
+    gcd
+    CMP  R0, R1       
+    SUBGT  R0, R0, R1  
+    SUBLT  R1, R1, R0   
+    BNE  gcd          
+    MOV  PC, LR       
+
+2.比较ADR和LDR两种伪指令
+
+
+3.请综述ARM的7种工作模式，及相互转换关系
+
+
+4.下面的语句分别属于哪种ARM指令，使用了什么寻址模式，注释其含义，其第二操作数各为什么形式？
+    ADD  R3，R2，R1，LSR  #2 ；R3?R2+(R1右移2位)
+
+    LDR R0，[R1，＃4]  ；R0←mem32[R1＋4]
