@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ADS-B飞行流量与航迹展示-北航ee计软队</title>
+    <link rel="stylesheet" href="final-main_design.css">
+    <!-- 其他头部元素... -->
+</head>
+<body>
+    <!-- 创建顶部导航栏 -->
+    <div class="header">
+        <h1>ADS-B 流量预测</h1>
+        <button id="about-btn">关于</button>
+    </div>
+
+    <!-- 主体内容容器 -->
+    <div class="main-container">
+        <div class="left-container">
+            <h2>流量预测查询</h2>
+            <input type="text" id="timePoint" placeholder="YYYY-MM-DD HH:MM:SS">
+            <button onclick="requestData()">获取流量数据</button>
+        </div>
+        <div class="right-container">
+            <h2>预测流量</h2>
+            <div id="output" class="flow-output">
+                <!-- 流量数据将在这里显示 -->
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- 显示航迹按钮的容器 -->
+    <div class="track-container">
+        <button class="track-display-button" onclick="window.location.href='track-display.html'">显示航迹</button>
+    </div>  
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <p>北航ee计软队 © 2023</p>
+    </footer>
+
+    <!-- 气泡提示框 -->
+    <div class="bubble" id="bubble" style="display: none;">
+        <!-- 气泡提示框内容将在这里通过JavaScript设置 -->
+    </div>
+
+    <!-- JavaScript代码 -->
+    <script>
+        // 获取“关于”按钮和气泡提示框元素
+        var aboutBtn = document.getElementById('about-btn');
+        var bubble = document.getElementById('bubble');
+        var bubbleVisible = false;
+
+        // 为“关于”按钮添加点击事件监听器
+        aboutBtn.addEventListener('click', function () {
+            if (bubbleVisible) {
+                bubble.style.display = 'none';
+                bubbleVisible = false;
+            } else {
+              bubble.innerHTML = `
+    <div style="text-align:center;"> <!-- 使标题居中 -->
+        <h1>欢迎使用我们的网站！</h1>
+    </div>
+    <h2>关于本网页</h2>
+    <p>本网站提供两个主要功能：</p>
+    <div style="text-align:center;"> <!-- 使标题居中 -->
+        <h3>1. 查询预测流量</h3>
+    </div>
+    <p>您可以通过输入指定时间格式来查询未来预测的流量数据。预测数据基于历史记录，存储在我们的后端数据库中。</p>
+    <ol>
+        <li>在指定框中输入日期和时间（如：2018-07-08 00:05:00）。</li>
+        <li>单击“查询”按钮。</li>
+        <li>您将收到相应时间点的预测流量数据。</li>
+    </ol>
+    <div style="text-align:center;"> <!-- 使标题居中 -->
+        <h3>2. 查询飞机航迹</h3>
+    </div>
+    <p>此功能允许您查看德国法兰克福机场过去30天内飞机的航迹数据。您可以在球型地球上或平面地图上查看航迹，并根据需要更改地球的显示形态。</p>
+    <ol>
+        <li>进入查询航迹页面。</li>
+        <li>输入航班号和时间（postime）。</li>
+        <li>您将获得该航班在指定时间的航迹信息。</li>
+        <li>可以在球型地球或平面地图上查看高亮显示的航迹线条，并根据需要切换地球的显示形态（地形图、城市图等）。</li>
+    </ol>
+    <p><strong>注意事项：</strong></p>
+    <ul>
+        <li>请确保输入正确的日期、时间和航班号以获取准确的数据。</li>
+        <li>查询结果将根据您的输入和后端数据库的数据提供。</li>
+    </ul>
+    <div style="text-align:center;"> <!-- 使标题居中 -->
+        <h2>如何使用本网站</h2>
+    </div>
+    <h3>查询预测流量：</h3>
+    <ol>
+        <li>在指定框中输入日期和时间。</li>
+        <li>点击“查询”按钮。</li>
+    </ol>
+    <h3>查询飞机航迹：</h3>
+    <ol>
+        <li>进入航迹查询页面。</li>
+        <li>输入航班号和时间。</li>
+        <li>获取航迹数据并在球型地球或平面地图上显示。</li>
+    </ol>
+    <h2>联系我们</h2>
+    <p>如果您在使用过程中遇到任何问题或有任何疑问，请随时联系我们的支持团队。</p>
+    <p>我们希望您享受使用我们网站的体验！</p>
+`;
+
+                bubble.style.display = 'block';
+                bubbleVisible = true;
+            }
+        });
+
+        function requestData() {
+            const timePoint = document.getElementById('timePoint').value;
+            if (timePoint) {
+                fetchFlightFlowData(timePoint);
+            } else {
+                alert('请填写时间点！');
+            }
+        }
+    
+        function fetchFlightFlowData(timePoint) {
+            const encodedTimePoint = encodeURIComponent(timePoint);
+            fetch(`http://127.0.0.1:5000/api/flight-flow?time_point=${encodedTimePoint}`)
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok: ' + response.statusText);
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    console.log(data);
+                    document.getElementById('output').innerHTML = '流量: ' + data.flow;
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('获取数据失败，请检查后端服务是否运行。');
+                });
+        }
+    </script>
+</body>
+</html>

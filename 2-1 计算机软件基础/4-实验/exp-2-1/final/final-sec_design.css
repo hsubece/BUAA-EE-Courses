@@ -1,0 +1,31 @@
+.query-container {
+    position: absolute; /* 或者 fixed，取决于您希望它如何显示 */
+    top: 50%; /* 调整为合适的值，以使其显示在您希望的位置 */
+    left: 10%; /* 同上 */
+    transform: translate(-50%, -50%); /* 用于确保窗口居中 */
+    width: 250px; /* 根据需要调整宽度 */
+    height: 100px;
+    background-color: rgba(30, 65, 122, 0.628); /* 半透明的白色背景 */
+    padding: 20px; /* 添加一些内边距 */
+    border-radius: 10px; /* 边框圆角 */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* 添加一些阴影效果 */
+    z-index: 100; /* 确保它位于其他元素之上 */
+
+}
+
+.query-container input,
+.query-container button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px; /* 增加内边距 */
+    border: none; /* 移除边框 */
+    border-radius: 5px; /* 圆角 */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3); /* 轻微的阴影 */
+}
+
+.query-container button {
+    background-color: #4CAF50; /* 绿色背景 */
+    color: white; /* 白色文字 */
+    font-weight: bold; /* 粗体字 */
+    cursor: pointer;
+}

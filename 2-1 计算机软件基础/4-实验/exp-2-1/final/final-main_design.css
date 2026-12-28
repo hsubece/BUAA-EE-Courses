@@ -1,0 +1,252 @@
+/* 设置页面基本样式 */
+body {
+    font-family: Arial, sans-serif;
+    /* 设置页面中文字的字体为Arial或sans-serif */
+    text-align: center;
+    /* 将页面中的文本内容居中显示 */
+    margin: 0;
+    /* 设置页面外边距为0 */
+    padding: 0;
+    /* 设置页面内边距为0 */
+    background-image: url('plane.jpg'); /* 替换为图片实际的路径 */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* 如果您希望图片在滚动时保持固定 */
+
+    
+}
+
+/* 设置顶部导航栏样式 */
+.header {
+   
+    top: 0;
+    /* 设置导航栏距离其父元素顶部的距离为0 */
+    width: 100%;
+    /* 设置导航栏宽度占据整个父元素的100% */
+    display: flex;
+    /* 设置导航栏内子元素为弹性盒子布局 */
+    justify-content: space-between;
+    /* 子元素在主轴上平均分布 */
+    align-items: center;
+    /* 子元素在交叉轴上居中对齐 */
+    background-color: rgba(11, 55, 175, 0.5);
+    /* 设置导航栏的背景颜色为带有50%透明度的蓝色 */
+    padding: 5px 30px;
+    /* 设置导航栏的内边距为5px顶部和底部，30px左右 */
+        /* 给header一个固定高度 */
+        height: 60px; /* 或根据实际情况调整 */
+}
+
+/* 设置顶部导航栏标题样式 */
+.header h1 {
+    margin-left: 0%;
+    /* 设置标题的左边距为0% */
+    color: #f0f0f0;
+    /* 设置标题的文字颜色为深灰色 */
+    margin-top: 20px;
+    /* 设置标题下方的外边距为20px */
+    margin-bottom: 20px;
+    /* 设置标题下方的外边距为20px */
+}
+
+/* 设置顶部导航栏按钮样式 */
+.header button {
+    margin-right: 5%;
+    /* 设置按钮的右边距为5% */
+    background-color: #4285f4;
+    /* 设置按钮的背景颜色为蓝色 */
+}
+
+/* 设置主要内容区域样式 */
+.main-container {
+    display: flex; /* Use flexbox for layout */
+    flex-direction: row; /* Align children in a row */
+    justify-content: space-between; /* Center children horizontally */
+    align-items: flex-start; /* Align children to the start of the cross axis */
+    flex-wrap: wrap; /* 允许容器换行 */
+    padding: 20px;
+    width: 100%;
+    max-width: 1200px; /* Or any maximum width you prefer */
+    margin: auto; /* Center the container on the page */
+    /* 给main-container一个顶部外边距，与header的高度一致 */
+    margin-top: 60px; /* 或根据header的实际高度调整 */
+}
+
+/* 设置按钮样式 */
+button {
+    margin: 10px;
+    /* 设置按钮与其他元素之间的外边距为10px */
+    padding: 15px 25px;
+    /* 设置按钮的内边距为15px顶部和底部，25px左右 */
+    font-size: 16px;
+    /* 设置按钮文字大小为16px */
+    cursor: pointer;
+    /* 设置鼠标悬停在按钮上时显示为手型光标 */
+    background-color: #4285f4;
+    /* 设置按钮的背景颜色为蓝色 */
+    color: white;
+    /* 设置按钮文字颜色为白色 */
+    border: none;
+    /* 去掉按钮的边框 */
+    border-radius: 4px;
+    /* 设置按钮的边框圆角为4px */
+}
+
+/* 设置鼠标悬停时按钮样式 */
+button:hover {
+    background-color: #3367d6;
+    /* 设置鼠标悬停时按钮的背景颜色为深蓝色 */
+}
+
+/* 设置气泡提示框样式 */
+.bubble {
+    position: fixed;
+    /* 设置气泡提示框的定位方式为被固定在浏览器窗口中，不会被其他元素遮挡 */
+    top: 150%;
+    /* 将提示框设置在“关于”按钮下方 */
+    left: 50%;
+    /* 设置提示框距离其父元素左侧的距离为50% */
+    transform: translate(-50%, -50%);
+    /* 利用transform属性将提示框向左上角移动50%的距离，实现垂直水平居中 */
+    background-color: rgba(189, 12, 12, 0.922);
+    /* 设置背景颜色为半透明灰色 */
+    padding: 20px;
+    /* 设置内边距为20px */
+    border-radius: 10px;
+    /* 设置边框圆角为10px */
+    display: none;
+    /* 初始状态下隐藏气泡提示框 */
+    z-index: 1;
+    /* 设置层级为1，使得气泡提示框显示在其他元素上方 */
+}
+
+/* 设置“关于”按钮样式 */
+#about-btn {
+    background-color: #4285f4;
+    /* 设置按钮的背景颜色为蓝色 */
+    color: white;
+    /* 设置按钮文字颜色为白色 */
+}
+
+/* 设置鼠标悬停时“关于”按钮样式 */
+#about-btn:hover {
+    background-color: #3367d6;
+    /* 设置鼠标悬停时按钮的背景颜色为深蓝色 */
+}
+
+/* 设置“航迹显示”按钮样式 */
+.trajectory-btn {
+    margin: 10px;
+    padding: 15px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4285f4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+/* 设置鼠标悬停时“航迹显示”按钮样式 */
+.trajectory-btn:hover {
+    background-color: #3367d6;
+}
+
+.left-container, .right-container {
+    /* 其他已有样式保持不变 */
+    background-color: rgba(66, 75, 236, 0.8); /* 设置背景颜色为白色，并且稍微透明 */
+    border: 2px solid #3551dd; /* 这将设置边框颜色为黑色 */
+    padding: 20px; /* 这将在内容周围添加一些内边距 */
+    margin: 10px 0; /* 这将确保在容器和其他元素之间有一些空间 */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* 这将添加一些轻微的阴影，给予立体感 */
+    width: calc(50% - 40px); /* 计算宽度，减去边距和边框的宽度保证两个容器相等 */
+    box-sizing: border-box; /* 包括边框和内边距在宽度计算内 */
+}
+
+/* 如果您希望容器宽度较宽，可调整宽度百分比 */
+.left-container, .right-container {
+    width: 40%; /* 或根据实际需要进行调整 */
+    height: 200px; /* 或者根据需要调整 */
+    margin: 0 auto; /* 如果您想居中对齐 */
+}
+
+h2 {
+    color: rgb(252, 248, 248);
+}
+.track-container {
+    width: 100%; /* 全宽度 */
+    text-align: center;
+    padding: 20px;
+    align-items: center; /* 水平居中 */
+}
+
+/* 设置航迹显示按钮的样式 */
+.track-display-button {
+    padding: 10px 20px; /* 设置按钮的内边距 */
+    background-color: #4285f4; /* 设置按钮背景颜色 */
+    color: white; /* 设置文本颜色为白色 */
+    font-size: 16px; /* 设置字体大小 */
+    margin: 10px 0; /* 设置按钮上下外边距 */
+    border: none; /* 移除边框 */
+    border-radius: 5px; /* 设置边框圆角 */
+    cursor: pointer; /* 设置鼠标悬停时的光标样式 */
+}
+
+/* 鼠标悬停在按钮上时改变背景颜色 */
+.track-display-button:hover {
+    background-color: #3367d6;
+}
+
+
+/* 确保页脚始终位于页面底部 */
+.site-footer {
+    position: fixed; /* 固定定位 */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f5f5f5;
+    text-align: center;
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+/* 气泡提示框的基本样式 */
+.bubble {
+    width: 80%;
+    max-height: 600px;
+    overflow-y: auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 100px;
+    z-index: 1000;
+    box-sizing: border-box; /* 确保padding包含在width内 */
+}
+
+/* 标题居中对齐 */
+.bubble h1, .bubble h2, .bubble h3 {
+    text-align: center;
+    margin: 0;
+}
+
+/* 列表和段落居左对齐 */
+.bubble ol, .bubble ul, .bubble p {
+    text-align: left;
+    padding-left: 40px; /* 增加左边距以对齐列表的项目符号或数字 */
+}
+
+/* 列表项内部文本对齐 */
+.bubble li {
+    text-align: left;
+    list-style-position: inside; /* 列表项目符号或数字内部对齐 */
+}
+
+/* 设置流量输出结果的样式 */
+.flow-output {
+    font-size: 28px; /* 设置字号为24px，您可以根据需要调整大小 */
+    color: white; /* 设置文字颜色为白色 */
+}
