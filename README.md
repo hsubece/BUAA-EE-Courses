@@ -76,7 +76,7 @@
 
 | 课程名称 | 包含模块 | 仓库文件数 | 体积 | 亮点 |
 | :--- | :--- | :---: | :---: | :--- |
-| [2-2 FPGA基础](./2-2%20FPGA%E5%9F%BA%E7%A1%80/) | 1-课件 / 5-考试 | 24 | 91.5 MB | — |
+| [2-2 FPGA基础](./2-2%20FPGA%E5%9F%BA%E7%A1%80/) | 1-课件 / 5-考试 | 23 | 37.9 MB | — |
 | [2-2 电磁场理论](./2-2%20%E7%94%B5%E7%A3%81%E5%9C%BA%E7%90%86%E8%AE%BA/) | 1-课件 / 2-教材 / 3-作业 / 5-考试 | 281 | 1230.2 MB | 含复习笔记 |
 | [2-2 电子电路（1）](./2-2%20%E7%94%B5%E5%AD%90%E7%94%B5%E8%B7%AF%EF%BC%881%EF%BC%89/) | 1-课件 / 2-教材 / 4-实验 / 5-考试 | 268 | 359 MB | 含复习笔记 |
 | [2-2 机器智能（Machine Intelligence）](./2-2%20%E6%9C%BA%E5%99%A8%E6%99%BA%E8%83%BD%EF%BC%88Machine%20Intelligence%EF%BC%89/) | 3-作业 | 10 | 18.7 MB | — |
@@ -141,21 +141,21 @@
 
 | 所属课程 | 文件名 | 大小 | 下载 |
 | :--- | :--- | :---: | :---: |
-| 1-1 高等代数 | $(@{Course=1-1 高等代数; AssetName=1-1_LinearAlgebra_Midterm_Past_Exams.zip; OrigName=工科高代期中考试往年题.zip; SizeMB=169.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-1_LinearAlgebra_Midterm_Past_Exams.zip}.OrigName) | 169.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_Midterm_Past_Exams.zip) |
-| 1-1 高等代数 | $(@{Course=1-1 高等代数; AssetName=1-1_LinearAlgebra_MIT_Notes.pdf; OrigName=线性代数mit笔记.pdf; SizeMB=135.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-1_LinearAlgebra_MIT_Notes.pdf}.OrigName) | 135.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_MIT_Notes.pdf) |
-| 1-2 电子设计基础 | $(@{Course=1-2 电子设计基础; AssetName=1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx; OrigName=12-综合实验-Arduino超声波测距仪兴趣拓展.pptx; SizeMB=161.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx}.OrigName) | 161.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx) |
-| 1-2 电子设计基础 | $(@{Course=1-2 电子设计基础; AssetName=1-2_ElecDesign_Training_3.pptx; OrigName=电子设计基础训练 3.pptx; SizeMB=178.7; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-2_ElecDesign_Training_3.pptx}.OrigName) | 178.7 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_Training_3.pptx) |
-| 2-1 单片机基础 | $(@{Course=2-1 单片机基础; AssetName=2-1_MCU_Basics_Bundle.zip; OrigName=2-1 单片机基础.zip; SizeMB=96.9; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_MCU_Basics_Bundle.zip}.OrigName) | 96.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_MCU_Basics_Bundle.zip) |
-| 2-1 基础物理学（2） | $(@{Course=2-1 基础物理学（2）; AssetName=2-1_Physics2_Handwritten_Notes.pdf; OrigName=基础物理学笔记.pdf; SizeMB=483.3; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_Physics2_Handwritten_Notes.pdf}.OrigName) | 483.3 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_Physics2_Handwritten_Notes.pdf) |
-| 2-1 计算机软件基础 | $(@{Course=2-1 计算机软件基础; AssetName=2-1_SoftwareBasics_Project_Slides_V10.5.pptx; OrigName=（V10.5）计软大作业答辩.pptx; SizeMB=445.4; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_SoftwareBasics_Project_Slides_V10.5.pptx}.OrigName) | 445.4 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Slides_V10.5.pptx) |
-| 2-1 计算机软件基础 | $(@{Course=2-1 计算机软件基础; AssetName=2-1_SoftwareBasics_Project_Demo.mp4; OrigName=计软大作业展示.mp4; SizeMB=424.2; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_SoftwareBasics_Project_Demo.mp4}.OrigName) | 424.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Demo.mp4) |
-| 3-1 电子电路（2） | $(@{Course=3-1 电子电路（2）; AssetName=3-1_ElecCircuits2_Group7_Materials.rar; OrigName=《电子电路(2)》研究报告及相关材料-第7组.rar; SizeMB=232.2; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_ElecCircuits2_Group7_Materials.rar}.OrigName) | 232.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Materials.rar) |
-| 3-1 电子电路（2） | $(@{Course=3-1 电子电路（2）; AssetName=3-1_ElecCircuits2_Group7_Slides.pptx; OrigName=第七组.pptx; SizeMB=151.8; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_ElecCircuits2_Group7_Slides.pptx}.OrigName) | 151.8 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Slides.pptx) |
-| 3-1 概率统计与随机过程 | $(@{Course=3-1 概率统计与随机过程; AssetName=3-1_ProbStat_2ed_Annotated_Notes.pdf; OrigName=概率统计教程 第2版 (邢家省_马健_刘明菊)-批注版.pdf; SizeMB=132.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_ProbStat_2ed_Annotated_Notes.pdf}.OrigName) | 132.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ProbStat_2ed_Annotated_Notes.pdf) |
-| 3-1 概率统计与随机过程 | $(@{Course=3-1 概率统计与随机过程; AssetName=3-1_StochasticProc_3ed_Annotated_Solutions.pdf; OrigName=随机过程理论第3版-批注解答.pdf; SizeMB=150.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_StochasticProc_3ed_Annotated_Solutions.pdf}.OrigName) | 150.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_StochasticProc_3ed_Annotated_Solutions.pdf) |
-| 3-1 通信基础实验 | $(@{Course=3-1 通信基础实验; AssetName=3-1_CommLab_Unit4_Report.zip; OrigName=通信基础实验报告-第四单元.zip; SizeMB=801.9; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_CommLab_Unit4_Report.zip}.OrigName) | 801.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Unit4_Report.zip) |
-| 3-1 通信基础实验 | $(@{Course=3-1 通信基础实验; AssetName=3-1_CommLab_Extension_Report.zip; OrigName=通信基础实验报告-拓展实验.zip; SizeMB=557.4; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_CommLab_Extension_Report.zip}.OrigName) | 557.4 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Extension_Report.zip) |
-| 3-2 自控原理 | $(@{Course=3-2 自控原理; AssetName=3-2_AutoControl_Lab5_Tutorial_Video.zip; OrigName=实验五讲解视频.zip; SizeMB=161.6; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-2_AutoControl_Lab5_Tutorial_Video.zip}.OrigName) | 161.6 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-2_AutoControl_Lab5_Tutorial_Video.zip) |
+| 1-1 高等代数 | `工科高代期中考试往年题.zip` | 169.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_Midterm_Past_Exams.zip) |
+| 1-1 高等代数 | `线性代数mit笔记.pdf` | 135.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_MIT_Notes.pdf) |
+| 1-2 电子设计基础 | `12-综合实验-Arduino超声波测距仪兴趣拓展.pptx` | 161.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx) |
+| 1-2 电子设计基础 | `电子设计基础训练 3.pptx` | 178.7 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_Training_3.pptx) |
+| 2-1 单片机基础 | `2-1 单片机基础.zip` | 96.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_MCU_Basics_Bundle.zip) |
+| 2-1 基础物理学（2） | `基础物理学笔记.pdf` | 477.0 MB (zip) | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_Physics2_Handwritten_Notes.zip) |
+| 2-1 计算机软件基础 | `（V10.5）计软大作业答辩.pptx` | 443.9 MB (zip) | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Slides_V10.5.zip) |
+| 2-1 计算机软件基础 | `计软大作业展示.mp4` | 424.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Demo.mp4) |
+| 3-1 电子电路（2） | `《电子电路(2)》研究报告及相关材料-第7组.rar` | 232.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Materials.rar) |
+| 3-1 电子电路（2） | `第七组.pptx` | 151.8 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Slides.pptx) |
+| 3-1 概率统计与随机过程 | `概率统计教程 第2版 (邢家省_马健_刘明菊)-批注版.pdf` | 132.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ProbStat_2ed_Annotated_Notes.pdf) |
+| 3-1 概率统计与随机过程 | `随机过程理论第3版-批注解答.pdf` | 150.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_StochasticProc_3ed_Annotated_Solutions.pdf) |
+| 3-1 通信基础实验 | `通信基础实验报告-第四单元.zip` | 801.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Unit4_Report.zip) |
+| 3-1 通信基础实验 | `通信基础实验报告-拓展实验.zip` | 557.4 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Extension_Report.zip) |
+| 3-2 自控原理 | `实验五讲解视频.zip` | 161.6 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-2_AutoControl_Lab5_Tutorial_Video.zip) |
 
 ---
 
@@ -230,7 +230,10 @@
 
 **2-1 科研课堂-王志鹏-无人机与无人车**
 - GVINS_Tightly_Coupled_GNSSVisualInertial_Fusion_for_Smooth_and_Consistent_State_Estimation.pdf
-- Robust Dense Mapping for Large-Scale Dynamic Environments_胡梓萌.pdf
+- Robust Dense Mapping for Large-Scale Dynamic Environments.pdf
+
+**2-2 FPGA基础**
+- Verilog硬件描述语言与设计_李洪革.pdf
 
 **2-2 电磁场理论**
 - 电磁场理论学习辅导与典型题解.pdf
@@ -247,7 +250,7 @@
 - 信号与系统 上册.pdf
 - 信号与系统 下册.pdf
 - 信号与系统手写笔记.pdf
-- 信号与系统作业-hzm.pdf
+- 信号与系统作业.pdf
 
 **2-3 大学英语A（2）**
 - Reference Book_adler-how+to+read+a+book+the+classic+guide+to+intelligent+reading.pdf
@@ -271,7 +274,7 @@
 
 **3-1 数字信号处理**
 - 离散时间信号处理-2ed-奥本海默_中文版.pdf
-- 数字信号处理（王俊等）-带习题解答-胡梓萌.pdf
+- 数字信号处理（王俊等）-带习题解答.pdf
 - 数字信号处理（王俊等）高等教育出版社.pdf
 
 **3-1 微波技术**

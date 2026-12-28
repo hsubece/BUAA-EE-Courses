@@ -15,7 +15,7 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=2-1 单片机基础; AssetName=2-1_MCU_Basics_Bundle.zip; OrigName=2-1 单片机基础.zip; SizeMB=96.9; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_MCU_Basics_Bundle.zip}.OrigName) | 96.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_MCU_Basics_Bundle.zip) |
+| `2-1 单片机基础.zip` | 96.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_MCU_Basics_Bundle.zip) |
 
 ## 未上传内容说明
 

@@ -16,8 +16,8 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=2-1 计算机软件基础; AssetName=2-1_SoftwareBasics_Project_Demo.mp4; OrigName=计软大作业展示.mp4; SizeMB=424.2; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_SoftwareBasics_Project_Demo.mp4}.OrigName) | 424.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Demo.mp4) |
-| $(@{Course=2-1 计算机软件基础; AssetName=2-1_SoftwareBasics_Project_Slides_V10.5.pptx; OrigName=（V10.5）计软大作业答辩.pptx; SizeMB=445.4; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_SoftwareBasics_Project_Slides_V10.5.pptx}.OrigName) | 445.4 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Slides_V10.5.pptx) |
+| `计软大作业展示.mp4` | 424.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Demo.mp4) |
+| `（V10.5）计软大作业答辩.pptx` | 443.9 MB (zip) | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_SoftwareBasics_Project_Slides_V10.5.zip) |
 
 ## 参考教材书单
 

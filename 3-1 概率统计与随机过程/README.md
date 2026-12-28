@@ -16,8 +16,8 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=3-1 概率统计与随机过程; AssetName=3-1_ProbStat_2ed_Annotated_Notes.pdf; OrigName=概率统计教程 第2版 (邢家省_马健_刘明菊)-批注版.pdf; SizeMB=132.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_ProbStat_2ed_Annotated_Notes.pdf}.OrigName) | 132.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ProbStat_2ed_Annotated_Notes.pdf) |
-| $(@{Course=3-1 概率统计与随机过程; AssetName=3-1_StochasticProc_3ed_Annotated_Solutions.pdf; OrigName=随机过程理论第3版-批注解答.pdf; SizeMB=150.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_StochasticProc_3ed_Annotated_Solutions.pdf}.OrigName) | 150.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_StochasticProc_3ed_Annotated_Solutions.pdf) |
+| `概率统计教程 第2版 (邢家省_马健_刘明菊)-批注版.pdf` | 132.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ProbStat_2ed_Annotated_Notes.pdf) |
+| `随机过程理论第3版-批注解答.pdf` | 150.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_StochasticProc_3ed_Annotated_Solutions.pdf) |
 
 ## 参考教材书单
 

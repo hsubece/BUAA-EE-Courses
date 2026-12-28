@@ -17,7 +17,7 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=2-1 基础物理学（2）; AssetName=2-1_Physics2_Handwritten_Notes.pdf; OrigName=基础物理学笔记.pdf; SizeMB=483.3; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\2-1_Physics2_Handwritten_Notes.pdf}.OrigName) | 483.3 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_Physics2_Handwritten_Notes.pdf) |
+| `基础物理学笔记.pdf` | 477.0 MB (zip) | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/2-1_Physics2_Handwritten_Notes.zip) |
 
 ## 参考教材书单
 

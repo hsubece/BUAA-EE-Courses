@@ -16,8 +16,8 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=1-1 高等代数; AssetName=1-1_LinearAlgebra_MIT_Notes.pdf; OrigName=线性代数mit笔记.pdf; SizeMB=135.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-1_LinearAlgebra_MIT_Notes.pdf}.OrigName) | 135.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_MIT_Notes.pdf) |
-| $(@{Course=1-1 高等代数; AssetName=1-1_LinearAlgebra_Midterm_Past_Exams.zip; OrigName=工科高代期中考试往年题.zip; SizeMB=169.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-1_LinearAlgebra_Midterm_Past_Exams.zip}.OrigName) | 169.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_Midterm_Past_Exams.zip) |
+| `线性代数mit笔记.pdf` | 135.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_MIT_Notes.pdf) |
+| `工科高代期中考试往年题.zip` | 169.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-1_LinearAlgebra_Midterm_Past_Exams.zip) |
 
 ## 参考教材书单
 

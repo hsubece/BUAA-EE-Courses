@@ -17,8 +17,8 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=3-1 电子电路（2）; AssetName=3-1_ElecCircuits2_Group7_Materials.rar; OrigName=《电子电路(2)》研究报告及相关材料-第7组.rar; SizeMB=232.2; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_ElecCircuits2_Group7_Materials.rar}.OrigName) | 232.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Materials.rar) |
-| $(@{Course=3-1 电子电路（2）; AssetName=3-1_ElecCircuits2_Group7_Slides.pptx; OrigName=第七组.pptx; SizeMB=151.8; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_ElecCircuits2_Group7_Slides.pptx}.OrigName) | 151.8 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Slides.pptx) |
+| `《电子电路(2)》研究报告及相关材料-第7组.rar` | 232.2 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Materials.rar) |
+| `第七组.pptx` | 151.8 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_ElecCircuits2_Group7_Slides.pptx) |
 
 ## 参考教材书单
 

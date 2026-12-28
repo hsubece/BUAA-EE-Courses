@@ -17,7 +17,7 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=3-2 自控原理; AssetName=3-2_AutoControl_Lab5_Tutorial_Video.zip; OrigName=实验五讲解视频.zip; SizeMB=161.6; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-2_AutoControl_Lab5_Tutorial_Video.zip}.OrigName) | 161.6 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-2_AutoControl_Lab5_Tutorial_Video.zip) |
+| `实验五讲解视频.zip` | 161.6 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-2_AutoControl_Lab5_Tutorial_Video.zip) |
 
 ## 参考教材书单
 

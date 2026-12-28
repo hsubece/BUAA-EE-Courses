@@ -16,8 +16,8 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=1-2 电子设计基础; AssetName=1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx; OrigName=12-综合实验-Arduino超声波测距仪兴趣拓展.pptx; SizeMB=161.5; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx}.OrigName) | 161.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx) |
-| $(@{Course=1-2 电子设计基础; AssetName=1-2_ElecDesign_Training_3.pptx; OrigName=电子设计基础训练 3.pptx; SizeMB=178.7; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\1-2_ElecDesign_Training_3.pptx}.OrigName) | 178.7 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_Training_3.pptx) |
+| `12-综合实验-Arduino超声波测距仪兴趣拓展.pptx` | 161.5 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_12_Arduino_Ultrasonic_Lab.pptx) |
+| `电子设计基础训练 3.pptx` | 178.7 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/1-2_ElecDesign_Training_3.pptx) |
 
 ## 未上传内容说明
 

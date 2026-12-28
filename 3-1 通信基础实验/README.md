@@ -14,8 +14,8 @@
 
 | 文件名 | 大小 | 下载链接 |
 | :--- | :---: | :---: |
-| $(@{Course=3-1 通信基础实验; AssetName=3-1_CommLab_Extension_Report.zip; OrigName=通信基础实验报告-拓展实验.zip; SizeMB=557.4; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_CommLab_Extension_Report.zip}.OrigName) | 557.4 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Extension_Report.zip) |
-| $(@{Course=3-1 通信基础实验; AssetName=3-1_CommLab_Unit4_Report.zip; OrigName=通信基础实验报告-第四单元.zip; SizeMB=801.9; LocalPath=C:\Users\86134\.gemini\antigravity\scratch\BUAA-EE-Courses-Releases\3-1_CommLab_Unit4_Report.zip}.OrigName) | 801.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Unit4_Report.zip) |
+| `通信基础实验报告-拓展实验.zip` | 557.4 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Extension_Report.zip) |
+| `通信基础实验报告-第四单元.zip` | 801.9 MB | [下载](https://github.com/hsubece/BUAA-EE-Courses/releases/download/v1.0.0/3-1_CommLab_Unit4_Report.zip) |
 
 ## 未上传内容说明
 

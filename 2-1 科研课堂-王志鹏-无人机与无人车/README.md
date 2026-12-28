@@ -13,7 +13,7 @@
 为遵守版权合规，商业出版教材扫描版不直接上传至公开仓库，仅列出书目供检索：
 
 - GVINS_Tightly_Coupled_GNSSVisualInertial_Fusion_for_Smooth_and_Consistent_State_Estimation.pdf
-- Robust Dense Mapping for Large-Scale Dynamic Environments_胡梓萌.pdf
+- Robust Dense Mapping for Large-Scale Dynamic Environments.pdf
 
 ---
 *仅供学习交流与复习参考，请勿用于任何学术不端行为。如有版权或隐私问题，请提交 Issue 联系删除。*
